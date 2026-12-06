@@ -1,7 +1,7 @@
 ---
-title: 'SSRF checks for MCP clients: what to validate before you connect to a URL'
-link: https://mcpcheckup.com/blog/ssrf-checks-for-mcp-clients
-published: '2026-11-27'
+title: 'MCP error -32000: Connection closed — causes and fixes'
+link: https://mcpcheckup.com/blog/mcp-error-32000-connection-closed
+published: '2026-12-06'
 provider: mcpcheckup-com
 repo: https://github.com/api-evangelist/mcpcheckup-com
 domain: mcpcheckup.com
